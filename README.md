@@ -206,3 +206,6 @@ See full production instructions in [DEPLOYMENT_GUIDE.md](DEPLOYMENT_GUIDE.md).
 - Frontend routing/classification logic is client-side and designed to be resilient.
 - Backend currently persists reports in JSON by default, with optional DB mode.
 - This repo includes both demo-friendly and production-friendly components.
+
+- MAY HAVING DUPLICATE FILE BECUSE IN ONE TIME THERE ARE 100 FILES ARE ALLOWED IN GITHUB
+- 
